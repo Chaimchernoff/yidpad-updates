@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "yidpad-0.13.382",
-  "releaseSerial": 202611230021,
-  "issuedAtEpochSeconds": 1798068910,
-  "expiresAtEpochSeconds": 1799278510,
+  "releaseSerial": 202611230022,
+  "issuedAtEpochSeconds": 1798069198,
+  "expiresAtEpochSeconds": 1799278798,
   "updateBaseUrl": "https://updates.yidpad.com/yidpad/onn-engineering-20261020/",
   "packageName": "com.yidpad.lockdown",
   "versionCode": 425,
@@ -15,7 +15,7 @@
   ],
   "minimumSdk": 28,
   "rollout": {
-    "percentage": 50,
+    "percentage": 100,
     "seed": "yidpad-target425"
   },
   "apk": {
