@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseId": "yidpad-0.13.388",
-  "releaseSerial": 202611230024,
-  "issuedAtEpochSeconds": 1798084962,
-  "expiresAtEpochSeconds": 1799294562,
+  "releaseSerial": 202611230025,
+  "issuedAtEpochSeconds": 1798085286,
+  "expiresAtEpochSeconds": 1799294886,
   "updateBaseUrl": "https://updates.yidpad.com/yidpad/onn-engineering-20261020/",
   "packageName": "com.yidpad.lockdown",
   "versionCode": 431,
@@ -15,7 +15,7 @@
   ],
   "minimumSdk": 28,
   "rollout": {
-    "percentage": 50,
+    "percentage": 100,
     "seed": "yidpad-wake431"
   },
   "apk": {

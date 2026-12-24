@@ -9,9 +9,9 @@
   "metadataSigningPublicKeySha256": "df93c9f5fc0a07b6d68fa894d7791e50f125b74b994f016ace2257ffd3c4720d",
   "lineageRootType": "first-release",
   "lineageRootSha256": null,
-  "previousLedgerSha256": "fbfcabd422e9dcad048ac7e1e09704e2e5cf01e77bf7f1cfddeb969df708c86c",
-  "highestReleaseSerial": 202611230024,
-  "acceptedManifestSha256": "4055bd4c12fbfef43214637c988375178f46b343c0130f670ad22f3869ae386f",
+  "previousLedgerSha256": "2ff17c72d91f918566c62e0c366e0185dee267b57acc672ac19e0560addcdc7b",
+  "highestReleaseSerial": 202611230025,
+  "acceptedManifestSha256": "cffa1acf7b0b8a09c2d64ecebee16d12f5c65ef6802a9cad3513c8d94f09895f",
   "releaseId": "yidpad-0.13.388",
   "targetModels": [
     "*",
@@ -19,7 +19,7 @@
     "SM-T500"
   ],
   "rolloutSeed": "yidpad-wake431",
-  "rolloutPercentage": 50,
+  "rolloutPercentage": 100,
   "packageName": "com.yidpad.lockdown",
   "versionCode": 431,
   "versionName": "0.13.388",
