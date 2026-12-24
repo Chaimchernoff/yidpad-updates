@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "releaseId": "yidpad-0.13.382",
-  "releaseSerial": 202611230022,
-  "issuedAtEpochSeconds": 1798069198,
-  "expiresAtEpochSeconds": 1799278798,
+  "releaseId": "yidpad-0.13.388",
+  "releaseSerial": 202611230023,
+  "issuedAtEpochSeconds": 1798083050,
+  "expiresAtEpochSeconds": 1799292650,
   "updateBaseUrl": "https://updates.yidpad.com/yidpad/onn-engineering-20261020/",
   "packageName": "com.yidpad.lockdown",
-  "versionCode": 425,
-  "versionName": "0.13.382",
+  "versionCode": 431,
+  "versionName": "0.13.388",
   "targetModels": [
     "*",
     "100135925",
@@ -15,12 +15,12 @@
   ],
   "minimumSdk": 28,
   "rollout": {
-    "percentage": 100,
-    "seed": "yidpad-target425"
+    "percentage": 10,
+    "seed": "yidpad-wake431"
   },
   "apk": {
-    "path": "yidpad-0.13.382.apk",
-    "sha256": "a75ed94c0e858af8633c3f403e670d01336b2f043cd98b8f4af3565338db27b7",
+    "path": "yidpad-0.13.388.apk",
+    "sha256": "3a175fa138e8fb42c15d090814737df58fac33b2d3789ea925778609ebec70ae",
     "sizeBytes": 28108075,
     "signerCertificateSha256": "e38f086a83aabf5ae0a4a61021967118fc83b7816af969f41479b5435b8eba65"
   }
