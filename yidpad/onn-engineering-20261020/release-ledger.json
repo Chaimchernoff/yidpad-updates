@@ -9,22 +9,22 @@
   "metadataSigningPublicKeySha256": "df93c9f5fc0a07b6d68fa894d7791e50f125b74b994f016ace2257ffd3c4720d",
   "lineageRootType": "first-release",
   "lineageRootSha256": null,
-  "previousLedgerSha256": "0570556a6e2eeee346fdf6f756a36737d6329b39952fbfa511073f3b09b5a692",
-  "highestReleaseSerial": 202611230027,
-  "acceptedManifestSha256": "75ae6f3a9ce06aebef2b8acdb41a60a7b09983c50e5672a9a2b98c23d6587093",
-  "releaseId": "yidpad-0.13.393",
+  "previousLedgerSha256": "b2f0dd1751607471af84ae712133a6767d81357cdcb01d46135e265702af7924",
+  "highestReleaseSerial": 202611230028,
+  "acceptedManifestSha256": "2b6d78c76c9e649d01a21be7f2bd19f18f58c027507a0f178e5e633c6ce85f94",
+  "releaseId": "yidpad-0.13.395",
   "targetModels": [
     "*",
     "100135925",
     "SM-T500"
   ],
-  "rolloutSeed": "yidpad-wake436",
+  "rolloutSeed": "yidpad-support438",
   "rolloutPercentage": 100,
   "packageName": "com.yidpad.lockdown",
-  "versionCode": 436,
-  "versionName": "0.13.393",
+  "versionCode": 438,
+  "versionName": "0.13.395",
   "minimumSdk": 28,
   "signerCertificateSha256": "e38f086a83aabf5ae0a4a61021967118fc83b7816af969f41479b5435b8eba65",
-  "apkSha256": "26651e10b41442540f92cf36a5557988bf1556412c150385dd148ff3c4a03856",
-  "apkSizeBytes": 28112171
+  "apkSha256": "5a74786a8103f743d348f239517f1b017d715ee6616b59f61df870b939c36cee",
+  "apkSizeBytes": 28120363
 }
