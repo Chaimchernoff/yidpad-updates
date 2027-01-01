@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "managedAppBaseUrl": "https://updates.yidpad.com/yidpad/apps/android-compatible-20261122/",
-  "catalogVersion": 9,
-  "issuedAtEpochSeconds": 1796168596,
-  "expiresAtEpochSeconds": 1798760596,
+  "catalogVersion": 10,
+  "issuedAtEpochSeconds": 1798825673,
+  "expiresAtEpochSeconds": 1801417673,
   "targetModels": [
     "*"
   ],
